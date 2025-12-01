@@ -1,0 +1,24 @@
+# Core Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+
+# Optional: Model Conversion to TFLite/ONNX
+tensorflow>=2.15.0
+onnx>=1.15.0
+onnxruntime>=1.16.0
+
+# Optional: Advanced Model Conversion Tools
+# Uncomment if needed for model conversion
+# ai-edge-torch>=0.1.0
+# nobuco>=0.1.0
+# onnx2tf>=1.20.0
+# onnx-tf>=1.10.0
+# onnxsim>=0.4.0
+# keras>=3.0.0
+
+# Additional Utilities
+pillow>=10.0.0
